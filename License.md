@@ -1,5 +1,5 @@
 ## 사용 라이선스
 
-   * [[MITLicense]]
+   * [[MITLicense]] 
 
    * [[Apache2.0License]]
