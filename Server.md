@@ -1,4 +1,4 @@
-# Server
+# Server 
 
 ## 서버종류
 * Select Server
