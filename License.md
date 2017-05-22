@@ -3,3 +3,5 @@
    * [[MITLicense]] 
 
    * [[Apache2.0License]]
+
+   * [[BSDLicense]]
