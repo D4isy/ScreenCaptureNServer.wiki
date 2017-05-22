@@ -1,4 +1,4 @@
-## 함께한 프로젝트 #1
+## 프로젝트 구성원
    * JaeMin Choi
    * KyuJin Lee
    * JaeHyeon Lee
